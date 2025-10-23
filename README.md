@@ -11,16 +11,6 @@ A custom Python implementation for integrating with Cloudflare's AI API, providi
 - Configurable model parameters
 - Clean, extensible API design
 
-## Skills Demonstrated
-
-- API integration and HTTP client management
-- Asynchronous programming with asyncio and httpx
-- Custom class design and implementation
-- Streaming data processing and parsing
-- Error handling and exception management
-- Type hinting and professional documentation
-- JSON data handling and parsing
-
 ## Usage
 
 ```python
@@ -87,4 +77,5 @@ Handle chat-style conversations asynchronously.
 - **api_token**: Cloudflare API token with AI permissions
 - **model**: AI model name (default: "meta-llama-3-8b-instruct")
 - **max_tokens**: Maximum output tokens (default: 512)
+
 - **temperature**: Response creativity (default: 0.7)
